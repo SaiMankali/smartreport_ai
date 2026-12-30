@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # SmartReport AI 2.0 - Docker + n8n + Ollama
 
 Local proof of concept. Uses **real local LLM inference**, not simulated AI. Sample transactions are fictional.
@@ -48,7 +48,7 @@ Record a 45-60 second screen capture: CSV upload -> click -> KPI cards -> AI sum
 - https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/
 - https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/
 - https://docs.ollama.com/api/generate
-=======
+
 🤖 Introducing SmartReport AI | Automate Your Business Reporting with AI!
 
 🚀 Still spending hours preparing daily Excel reports? Let AI do the work for you!
@@ -99,4 +99,3 @@ LinkedIn: www.linkedin.com/in/saikrishna992
 Youtube: https://youtube.com/@Mankali-um1mq?si=EegyEKI7HUb6ywPo
 
 🚀 SmartReport AI | Automate Reports. Unlock Insights. Grow Faster.
->>>>>>> 52169b70b73ff4d78685162aa215465c2cf57d66
