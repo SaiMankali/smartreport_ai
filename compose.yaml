@@ -1,0 +1,29 @@
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:3.5.6
+    ports: ["127.0.0.1:5679:5678"]
+    environment:
+      - N8N_HOST=localhost
+      - N8N_PROTOCOL=http
+      - WEBHOOK_URL=http://localhost:5679/
+      - GENERIC_TIMEZONE=Asia/Kolkata
+      - N8N_DIAGNOSTICS_ENABLED=false
+    volumes: ["n8n_data:/home/node/.n8n"]
+  ollama:
+    image: ollama/ollama:latest
+    ports: ["127.0.0.1:11434:11434"]
+    volumes: ["ollama_data:/root/.ollama"]
+  analytics:
+    build: ./analytics
+    environment:
+      - PYTHONUNBUFFERED=1
+  dashboard:
+    build: ./dashboard
+    ports: ["127.0.0.1:8501:8501"]
+    environment:
+      - N8N_URL=http://n8n:5678/webhook/smartreport
+      - DEMO_PASSWORD=${DEMO_PASSWORD}
+    depends_on: [n8n]
+volumes:
+  n8n_data:
+  ollama_data:

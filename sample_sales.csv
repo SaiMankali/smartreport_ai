@@ -1,0 +1,6 @@
+Date,Invoice_ID,Customer,Product,Quantity,Unit_Price,Payment_Status
+2026-12-26,INV001,ABC Stores,Rice,20,1500,Paid
+2026-12-26,INV002,XYZ Mart,Oil,15,1800,Pending
+2026-12-26,INV003,City Retail,Sugar,30,950,Paid
+2026-12-27,INV004,ABC Stores,Oil,10,1800,Pending
+2026-12-27,INV005,Metro Shop,Rice,25,1500,Paid
